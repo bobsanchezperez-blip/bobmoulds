@@ -1,0 +1,6 @@
+{
+  "demo": true,
+  "aviso": "Demo privada para invitados · precios orientativos · no se cobra nada",
+  "max_cola": 3,
+  "max_pedidos_hora": 6
+}

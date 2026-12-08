@@ -1,0 +1,69 @@
+{
+  "tarifa_hora_eur": 30,
+  "horas_diseno": 1.0,
+  "horas_por_molde": 0.5,
+  "silicona_eur_kg": 32.8,
+  "factor_precio_silicona": 2.0,
+  "densidad_silicona_g_cm3": 1.13,
+  "merma_silicona": 0.1,
+  "filamento_eur_kg": 18.0,
+  "densidad_filamento_g_cm3": 1.24,
+  "factor_relleno_caja": 1.0,
+  "gramos_por_hora_impresion": 15,
+  "coste_hora_maquina_eur": 0.4,
+  "embalaje_eur": 1.5,
+  "peso_embalaje_g": 150,
+  "merma_fallos": 0.1,
+  "margen_beneficio": 0.25,
+  "precio_minimo_diseno_eur": 40,
+  "precio_minimo_molde_eur": 25,
+  "precio_solo_diseno_eur": 30,
+  "horas_solo_diseno": 0.75,
+  "comision_pago_pct": 0.015,
+  "comision_pago_fija_eur": 0.25,
+  "limite_impresora_mm": 255,
+  "envio": {
+    "ES-CN": [
+      {
+        "hasta_g": 1000,
+        "eur": 10.45
+      }
+    ],
+    "ES-PEN": [
+      {
+        "hasta_g": 1000,
+        "eur": 10.45
+      }
+    ],
+    "ES-BAL": [
+      {
+        "hasta_g": 1000,
+        "eur": 10.45
+      }
+    ],
+    "ES-CM": [
+      {
+        "hasta_g": 1000,
+        "eur": 10.45
+      }
+    ],
+    "ES": [
+      {
+        "hasta_g": 1000,
+        "eur": 10.45
+      }
+    ],
+    "EU1": [],
+    "EU2": [],
+    "AM": [],
+    "AS-OC": [],
+    "AF": []
+  },
+  "envio_nota": "PENDIENTE: ES-CN, ES-PEN, ES-BAL y ES-CM tienen provisionalmente la tarifa de 'España' (10,45 € hasta 1 kg). Sustituir por la tarifa real de Correos de cada zona.",
+  "lineas": {
+    "jabon": {
+      "silicona_eur_kg": null,
+      "_nota": "Pon aquí el precio por kg de la silicona de estaño (incluido envío). Mientras esté vacío se usa el de la alimentaria."
+    }
+  }
+}

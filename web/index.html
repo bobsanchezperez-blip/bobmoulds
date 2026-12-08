@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bobmoulds · Tu logo, convertido en bombón</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="Sube tu logo y ve al momento tu molde de silicona alimentaria para bombones, con vista previa y precio. Diseñado y fabricado en Canarias.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fff9f3; --surface:#ffffff; --surface-2:#fff3ea; --line:#f0dccf;
+  --text:#3b2417; --muted:#7a5b4a; --accent:#c9b5f2; --accent-ink:#2a1b45; --accent-soft:#f3edff;
+  --peach:#ffd1ba; --peach-soft:#ffe3d4; --mint:#d7f7e8; --mint-2:#bfe7d2; --sky:#cfe8ff; --butter:#fff1d6;
+  --caramel:#a8571f; --ok:#22694a; --warn:#9a3f14;
+  --radius:18px; --maxw:1180px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+[id]{scroll-margin-top:96px}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.1;margin:0}
+a{color:#6b4fb0}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid #8b6fd6;outline-offset:2px;border-radius:6px}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:rgba(255,249,243,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;color:var(--text);text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand svg{color:#8b6fd6}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;border:0;font:600 15px Inter,sans-serif;cursor:pointer;text-decoration:none;transition:transform .15s,background .15s}
+.btn-primary{background:var(--text);color:#fff}
+.btn-primary:hover{background:#56362a}
+.btn-primary:disabled{background:#d9c9bf;color:#7a5b4a;cursor:not-allowed}
+.btn-ghost{background:var(--surface);color:var(--text);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--surface)}
+
+/* hero */
+.hero{padding:88px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--caramel);background:var(--butter);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(40px,6vw,72px);letter-spacing:-.035em}
+.hero h1 em{font-style:normal;color:#7b5cc9}
+.hero p{font-size:19px;color:var(--muted);max-width:560px;margin:22px 0 32px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero-art{aspect-ratio:1;border-radius:28px;background:var(--mint);border:1px solid #c6ecd9;display:grid;place-items:center;position:relative;overflow:hidden}
+.tray{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:28px;background:#b99be0;border-radius:36px;box-shadow:inset 0 -10px 0 rgba(0,0,0,.1),0 30px 50px rgba(59,36,23,.18);transform:rotate(-8deg)}
+.cav{width:clamp(56px,8vw,92px);aspect-ratio:1;border-radius:50%;background:#a88be0;box-shadow:inset 0 6px 10px rgba(0,0,0,.28);display:grid;place-items:center}
+.cav span{width:62%;aspect-ratio:1;border-radius:50%;background:#4a2c1d;box-shadow:inset 0 3px 0 rgba(255,255,255,.12);display:grid;place-items:center;color:#e9c79c;font:700 clamp(14px,2vw,22px) "Space Grotesk",Inter,sans-serif}
+
+/* steps */
+section{padding:64px 0}
+.sec-head{margin-bottom:32px}
+.sec-head h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.02em}
+.sec-head p{color:var(--muted);margin:10px 0 0;max-width:640px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;list-style:none;padding:0;margin:0}
+.step{background:var(--peach-soft);border:0;border-radius:var(--radius);padding:26px}
+.step:nth-child(2){background:var(--mint)}
+.step:nth-child(3){background:var(--sky)}
+.step .n{font:700 14px "Space Grotesk",Inter,sans-serif;color:#fff;background:var(--text);width:32px;height:32px;border-radius:50%;display:grid;place-items:center;margin-bottom:16px}
+.step h3{font-size:20px;margin-bottom:8px}
+.step p{color:var(--muted);margin:0}
+
+/* configurator */
+.config{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:start}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:0 1px 2px rgba(59,36,23,.04),0 12px 32px rgba(59,36,23,.06)}
+.card h3{font-size:20px;margin-bottom:18px}
+.field{margin-bottom:22px}
+.field > label,.legend{display:block;font-weight:600;margin-bottom:8px}
+.hint{font-size:14px;color:var(--muted);margin-top:6px}
+.drop{position:relative;border:2px dashed var(--line);border-radius:14px;padding:22px;display:flex;gap:16px;align-items:center;cursor:pointer;transition:border-color .15s,background .15s}
+.drop:hover,.drop.over{border-color:#8b6fd6;background:var(--accent-soft)}
+.drop input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.thumb{width:72px;height:72px;border-radius:12px;background:var(--surface-2);display:grid;place-items:center;flex:none;overflow:hidden}
+.thumb img{max-width:90%;max-height:90%;object-fit:contain}
+.thumb svg{color:#8a7a6f}
+.drop strong{display:block}
+.range-row{display:flex;align-items:center;gap:14px}
+.range-row input[type=range]{flex:1;accent-color:#8b6fd6;height:44px}
+.range-row output{min-width:62px;text-align:right;font:600 15px "Space Grotesk",Inter,sans-serif}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.stepper{display:flex;align-items:center;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface-2)}
+.stepper button{width:46px;height:46px;border:0;background:transparent;color:var(--text);font-size:20px;cursor:pointer}
+.stepper button:hover{background:var(--line)}
+.stepper input{flex:1;min-width:0;height:46px;border:0;background:transparent;color:var(--text);text-align:center;font:600 16px "Space Grotesk",Inter,sans-serif;-moz-appearance:textfield}
+.stepper input::-webkit-outer-spin-button,.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+select,input[type=text],input[type=email],input[type=tel],textarea{width:100%;min-height:46px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);color:var(--text);font:15px Inter,sans-serif;padding:10px 14px}
+textarea{min-height:90px;resize:vertical}
+.check{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--muted)}
+.field > label.check{display:flex;font-weight:400}
+.check input{width:22px;height:22px;margin:2px 0 0;accent-color:#8b6fd6;flex:none}
+.summary{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;border-radius:12px;background:var(--butter);margin-bottom:18px;font-size:15px}
+.summary b{font-family:"Space Grotesk",Inter,sans-serif}
+.errors{color:var(--warn);font-size:14px;margin:12px 0 0;padding-left:18px}
+
+/* result */
+.result{min-height:520px;display:flex;flex-direction:column}
+.empty{flex:1;display:grid;place-items:center;text-align:center;color:var(--muted);padding:40px 12px}
+.empty svg{margin:0 auto 14px;color:var(--line)}
+.progress{flex:1;display:flex;flex-direction:column;justify-content:center;gap:20px;padding:24px 4px}
+.bar{height:10px;border-radius:999px;background:var(--surface-2);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#8b6fd6;transition:width .8s ease}
+.plist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.plist li{display:flex;gap:10px;align-items:center;color:var(--muted)}
+.plist li.on{color:var(--text)}
+.plist li.done{color:var(--ok)}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--line);flex:none}
+.on .dot{background:#8b6fd6;animation:pulse 1s infinite}
+.done .dot{background:var(--ok)}
+@keyframes pulse{50%{opacity:.35}}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tab{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);font:500 14px Inter;cursor:pointer}
+.tab[aria-selected=true]{background:var(--text);color:#fff;border-color:var(--text)}
+.viewer{border-radius:14px;background:#f6ece3;aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;margin-bottom:18px}
+.viewer img{width:100%;height:100%;object-fit:contain}
+.specs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{font-size:13px;padding:6px 12px;border-radius:999px;background:var(--surface-2);color:var(--muted)}
+.price{width:100%;border-collapse:collapse;font-size:15px}
+.price td{padding:9px 0;border-bottom:1px solid var(--line)}
+.price td:last-child{text-align:right;font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;white-space:nowrap}
+.price .sub td{color:var(--muted);font-size:13px;border:0;padding-top:0}
+.price .total td{border:0;padding-top:16px;font-size:22px;font-family:"Space Grotesk",Inter,sans-serif;font-weight:700}
+.price .total td:last-child{color:#6b4fb0}
+.recalc{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.notice{font-size:13px;color:var(--muted);margin:10px 0 0}
+.warn{background:var(--peach-soft);border:1px solid var(--peach);color:var(--warn);padding:10px 14px;border-radius:12px;font-size:14px;margin-top:12px}
+.request{margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}
+.ok-box{background:var(--mint);border:1px solid var(--mint-2);color:var(--ok);padding:16px;border-radius:12px}
+
+.shapes-set{border:0;padding:0;margin:0 0 22px}
+.shapes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.shape{position:relative}
+.shape input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.shape span{display:flex;flex-direction:column;align-items:center;gap:6px;min-height:84px;justify-content:center;padding:8px 4px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);font-size:13px;text-align:center;color:var(--muted);transition:border-color .15s,background .15s}
+.shape svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2.4}
+.shape input:checked + span{border-color:#8b6fd6;color:var(--text);background:var(--accent-soft)}
+.shape input:checked + span svg{color:#6b4fb0}
+.shape input:focus-visible + span{outline:3px solid #8b6fd6;outline-offset:2px}
+.live{border-radius:14px;overflow:hidden;margin-bottom:14px;background:#f6ece3;min-height:200px;touch-action:none}
+.live canvas{display:block;width:100%!important;height:auto!important}
+@media (max-width:560px){.shapes{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.mods{border:0;padding:0;margin:0 0 16px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mods legend{margin-bottom:8px}
+.mod{position:relative}
+.mod input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.mod span{display:flex;flex-direction:column;gap:4px;height:100%;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--surface-2)}
+.mod small{color:var(--muted);font-size:13px;line-height:1.35}
+.mod em{font:600 17px "Space Grotesk",Inter,sans-serif;font-style:normal;margin-top:auto;padding-top:6px}
+.mod input:checked + span{border-color:#8b6fd6;background:var(--accent-soft);box-shadow:0 0 0 1px #8b6fd6}
+.mod input:focus-visible + span{outline:3px solid #8b6fd6;outline-offset:2px}
+@media (max-width:480px){.mods{grid-template-columns:1fr}}
+
+.impresora input[type=number]{width:100%;min-height:44px;border:1px solid var(--line, #e3d8cc);border-radius:12px;padding:10px 12px;font:15px Inter,sans-serif;background:inherit;color:inherit}
+.cabe-ok{color:#22694a;font-weight:600}
+.cabe-no{color:#9a3f14;font-weight:600}
+
+/* faq + footer */
+.faq{display:grid;gap:12px;max-width:820px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 20px}
+summary{cursor:pointer;font-weight:600;min-height:52px;display:flex;align-items:center}
+details p{color:var(--muted);margin:0 0 16px}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:900px){
+  .hero{padding:56px 0 32px}
+  .hero-grid,.config{grid-template-columns:1fr}
+  .hero-art{max-width:420px;margin:0 auto;width:100%}
+  .steps{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .wrap{padding:0 16px}
+  .card{padding:20px}
+  .grid2,.recalc{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+/* correcciones de accesibilidad (guía de Vercel) */
+.drop:has(input:focus-visible){outline:3px solid var(--violet);outline-offset:3px}
+.live canvas:focus-visible{outline:3px solid var(--violet);outline-offset:-4px;border-radius:24px}
+.field-error{color:var(--warn,#9a3f14);font-size:14px;font-weight:600;margin:6px 0 0}
+[aria-invalid=true]{border-color:var(--warn,#9a3f14)!important}
+.drop:has([aria-invalid=true]){border-color:var(--warn,#9a3f14)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true"><rect x="2" y="6" width="24" height="16" rx="7" stroke="currentColor" stroke-width="2.2"/><circle cx="9" cy="14" r="2.6" fill="currentColor"/><circle cx="19" cy="14" r="2.6" fill="currentColor"/></svg>
+      Bobmoulds
+    </a>
+    <a class="btn btn-primary" href="#crear">Crear mi molde</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Moldes de silicona a medida · Canarias</span>
+        <h1>Tu logo, convertido en <em>bombón</em>.</h1>
+        <p>Sube tu logo y en un par de minutos verás tu molde de silicona alimentaria, cómo quedará el bombón y el precio. Sin esperas, sin correos de ida y vuelta.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#crear">Subir mi logo</a>
+          <a class="btn btn-ghost" href="#como">Cómo funciona</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="tray">
+          <div class="cav"><span>B</span></div><div class="cav"><span>B</span></div><div class="cav"><span>B</span></div>
+          <div class="cav"><span>B</span></div><div class="cav"><span>B</span></div><div class="cav"><span>B</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="como">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Cómo funciona</h2>
+        <p>Para hoteles, chocolaterías, pastelerías y empresas que quieren su marca en cada bocado.</p>
+      </div>
+      <ol class="steps">
+        <li class="step"><div class="n">1</div><h3>Sube tu logo</h3><p>Mejor en negro sobre fondo blanco o transparente. Elige la forma, las medidas, la altura y la profundidad del logo.</p></li>
+        <li class="step"><div class="n">2</div><h3>Ve tu molde al momento</h3><p>Ves el bombón en 3D mientras lo ajustas. Al confirmar, generamos el molde de silicona y te damos el precio desglosado.</p></li>
+        <li class="step"><div class="n">3</div><h3>Lo revisamos y fabricamos</h3><p>Revisamos cada diseño antes de producirlo y te enviamos la confirmación con el enlace de pago.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="crear">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Crea tu molde</h2>
+        <p>Elige forma, medidas y relieve, y mira tu bombón en 3D al momento. Cuando te guste, pulsa el botón para ver el molde y el precio.</p>
+      </div>
+
+      <div class="config">
+        <form class="card" id="form" novalidate>
+          <h3>Tu bombón</h3>
+
+          <div class="field">
+            <span class="legend" id="lbl-logo">Logo o imagen</span>
+            <div class="drop" id="drop">
+              <div class="thumb" id="thumb">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 16V4m0 0-4 4m4-4 4 4"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+              </div>
+              <div>
+                <strong id="drop-title">Arrastra tu logo o pulsa para elegirlo</strong>
+                <span class="hint">PNG, JPG o SVG · máx. 8 MB</span>
+              </div>
+              <input type="file" id="file" accept=".png,.jpg,.jpeg,.svg,.webp" aria-labelledby="lbl-logo">
+            </div>
+            <label class="check" style="margin-top:12px"><input type="checkbox" id="invertir"><span>Mi logo es claro sobre fondo oscuro</span></label>
+          </div>
+
+          <fieldset class="field shapes-set">
+            <legend class="legend">Forma del bombón</legend>
+            <div class="shapes">
+              <label class="shape"><input type="radio" name="forma" value="redondo" checked><span><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14"/></svg>Redondo</span></label>
+              <label class="shape"><input type="radio" name="forma" value="rect"><span><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="7" width="26" height="26" rx="6"/></svg>Cuadrado</span></label>
+              <label class="shape"><input type="radio" name="forma" value="ovalado"><span><svg viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="20" rx="16" ry="11"/></svg>Ovalado</span></label>
+              <label class="shape"><input type="radio" name="forma" value="barrita"><span><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="13" width="34" height="14" rx="7"/></svg>Barrita</span></label>
+              <label class="shape"><input type="radio" name="forma" value="contorno"><span><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 26c0-9 5-17 12-17 4 0 5 4 9 4 4 0 4 5 2 8-2 4 2 7-2 9-5 3-9-1-13 1-5 2-8-1-8-5z"/></svg>Silueta del logo</span></label>
+              <label class="shape"><input type="radio" name="forma" value="semiesfera"><span><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 29a15 15 0 0 1 30 0z"/></svg>Semiesférico</span></label>
+              <label class="shape"><input type="radio" name="forma" value="tableta"><span><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="9" width="34" height="22" rx="3"/><rect x="7" y="13" width="26" height="14" rx="1" fill="none" stroke="#fff" stroke-width="1.5" opacity=".7"/></svg>Tableta</span></label>
+              <label class="shape" style="display:none"><input type="radio" name="forma" value="silueta"><span>Más formas</span></label>
+            </div>
+          </fieldset>
+          <div class="field" id="box-silueta" style="margin-top:12px">
+            <label for="silueta">Más formas</label>
+            <div style="display:flex;gap:10px;align-items:center">
+              <canvas id="silueta-icono" width="44" height="44" aria-hidden="true" style="flex:none;width:44px;height:44px"></canvas>
+              <select id="silueta" style="flex:1"><option value="">Elige una forma…</option></select>
+            </div>
+            <p class="hint">Formas clásicas de bombonería: corazón, concha, hoja, gota, estrella… Tu logo va en relieve dentro. Ajusta ancho y largo en «La medida».</p>
+          </div>
+
+          <div class="field grid2">
+            <div>
+              <label for="ancho" id="lbl-ancho">Diámetro</label>
+              <div class="range-row"><input type="range" id="ancho" min="20" max="60" step="1" value="30"><output for="ancho" id="ancho-out">30 mm</output></div>
+            </div>
+            <div id="box-largo" hidden>
+              <label for="largo">Largo</label>
+              <div class="range-row"><input type="range" id="largo" min="20" max="70" step="1" value="30"><output for="largo" id="largo-out">30 mm</output></div>
+            </div>
+          </div>
+
+          <div class="field" id="box-radio" hidden>
+            <label for="radio">Radio de las esquinas</label>
+            <div class="range-row"><input type="range" id="radio" min="0" max="15" step="0.5" value="4"><output for="radio" id="radio-out">4 mm</output></div>
+          </div>
+
+          <div class="field grid2">
+            <div>
+              <label for="cuerpo">Altura del bombón</label>
+              <div class="range-row"><input type="range" id="cuerpo" min="3" max="30" step="0.5" value="8"><output for="cuerpo" id="cuerpo-out">8 mm</output></div>
+            </div>
+            <div>
+              <label for="relieve">Profundidad del logo</label>
+              <div class="range-row"><input type="range" id="relieve" min="0.6" max="6" step="0.1" value="1.5"><output for="relieve" id="relieve-out">1,5 mm</output></div>
+            </div>
+            <div>
+              <label for="borde">Borde superior redondeado</label>
+              <div class="range-row"><input type="range" id="borde" min="0" max="4" step="0.25" value="0"><output for="borde" id="borde-out">0 mm</output></div>
+            </div>
+          </div>
+
+          <div class="field" id="box-escala">
+            <label for="escala-logo">Tamaño del logo en la cara</label>
+            <div class="range-row"><input type="range" id="escala-logo" min="20" max="100" step="5" value="100"><output for="escala-logo" id="escala-logo-out">100 %</output></div>
+            <p class="hint">100 % ocupa toda la cara del bombón; bájalo para dejar más borde liso alrededor.</p>
+          </div>
+          <div class="field" id="box-cubrir" hidden>
+            <label for="cubrir">Cubrir el bombón</label>
+            <select id="cubrir">
+              <option value="">Solo mi logo</option>
+              <option value="envolver">Mi imagen envolviendo todo el bombón</option>
+              <option value="repetir">Mi imagen repetida por todo el bombón</option>
+              <option value="panal">Malla de celdas (no usa la imagen)</option>
+            </select>
+            <div id="row-malla" hidden style="margin-top:10px">
+              <label for="malla" id="lbl-malla">Tamaño de cada pieza de la malla</label>
+              <div class="range-row"><input type="range" id="malla" min="3" max="15" step="0.5" value="6"><output for="malla" id="malla-out">6 mm</output></div>
+            </div>
+            <p class="hint">Con «envolver», «repetida» o «malla» el relieve cubre toda la semiesfera, desde arriba hasta la base.</p>
+          </div>
+          <div class="field grid2">
+            <div>
+              <label for="modo">Logo</label>
+              <select id="modo"><option value="alto">En relieve (sobresale)</option><option value="grabado">Grabado (hundido)</option></select>
+            </div>
+            <div>
+              <label for="cupula">Cara abombada</label>
+              <div class="range-row"><input type="range" id="cupula" min="0" max="4" step="0.25" value="0"><output for="cupula" id="cupula-out">0 mm</output></div>
+            </div>
+          </div>
+
+          <div class="field grid2">
+            <div>
+              <label for="filas">Filas</label>
+              <div class="stepper"><button type="button" data-step="filas:-1" aria-label="Menos filas">−</button><input type="number" id="filas" min="1" max="6" value="2" inputmode="numeric"><button type="button" data-step="filas:1" aria-label="Más filas">+</button></div>
+            </div>
+            <div>
+              <label for="columnas">Columnas</label>
+              <div class="stepper"><button type="button" data-step="columnas:-1" aria-label="Menos columnas">−</button><input type="number" id="columnas" min="1" max="6" value="3" inputmode="numeric"><button type="button" data-step="columnas:1" aria-label="Más columnas">+</button></div>
+            </div>
+          </div>
+
+          <div class="field grid2">
+            <div>
+              <label for="unidades">Moldes iguales</label>
+              <div class="stepper"><button type="button" data-step="unidades:-1" aria-label="Menos moldes">−</button><input type="number" id="unidades" min="1" max="20" value="1" inputmode="numeric"><button type="button" data-step="unidades:1" aria-label="Más moldes">+</button></div>
+            </div>
+            <div>
+              <label for="zona">Envío a</label>
+              <select id="zona"></select>
+            </div>
+          </div>
+
+          <div class="summary" aria-live="polite">
+            <span>Bandeja de <b id="cav-count">6</b> bombones</span>
+            <span id="size-hint">Sube tu logo para ver medidas</span>
+          </div>
+
+          <label class="check field">
+            <input type="checkbox" id="derechos">
+            <span>Confirmo que tengo derechos para usar esta imagen o logo (es mío o tengo permiso de su titular).</span>
+          </label>
+
+          <button class="btn btn-primary" type="submit" id="go" style="width:100%">Ver mi molde y precio</button>
+          <ul class="errors" id="errors" role="alert"></ul>
+        </form>
+
+        <div class="card result" id="result" aria-live="polite">
+          <div class="empty" id="st-empty">
+            <div id="empty-msg">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="6" y="16" width="52" height="32" rx="14"/><circle cx="22" cy="32" r="6"/><circle cx="42" cy="32" r="6"/></svg>
+              <h3>Aquí verás tu bombón en 3D</h3>
+              <p>Sube tu logo y ajusta forma y medidas: la vista cambia al momento. Arrastra para girarla.</p>
+            </div>
+          </div>
+          <div id="live-wrap" hidden>
+            <div class="live" id="live" role="img" aria-label="Vista 3D del bombón"></div>
+            <div class="specs" id="live-specs"></div>
+            <p class="hint">Arrastra o usa las flechas para girar · rueda o +/− para acercar. Las paredes llevan 8° de desmoldeo para que el bombón salga limpio.</p>
+            <p class="warn" id="live-warn" hidden></p>
+          </div>
+
+          <div class="progress" id="st-progress" hidden>
+            <h3 id="prog-title">Preparando tu molde…</h3>
+            <div class="bar" role="progressbar" aria-label="Progreso" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="bar"></i></div>
+            <ul class="plist" id="plist">
+              <li data-k="0"><span class="dot"></span>En cola</li>
+              <li data-k="1"><span class="dot"></span>Convirtiendo tu logo en 3D</li>
+              <li data-k="2"><span class="dot"></span>Generando la bandeja de silicona</li>
+              <li data-k="3"><span class="dot"></span>Preparando vista previa y precio</li>
+            </ul>
+            <p class="hint" id="prog-hint">Suele tardar entre 1 y 2 minutos. No cierres esta página.</p>
+          </div>
+
+          <div id="st-error" hidden>
+            <h3>No hemos podido generar el molde</h3>
+            <p class="warn" id="err-msg"></p>
+            <p class="hint">Prueba con una versión del logo en negro sobre fondo blanco, o escríbenos y lo preparamos a mano.</p>
+          </div>
+
+          <div id="st-ok" hidden>
+            <div class="tabs" role="tablist" aria-label="Vistas">
+              <button class="tab" role="tab" aria-selected="true" data-img="preview_bombon">Bombón</button>
+              <button class="tab" role="tab" aria-selected="false" data-img="preview_molde_abajo">Molde de silicona</button>
+            </div>
+            <div class="viewer"><img id="viewer-img" alt="Vista previa del bombón"></div>
+            <div class="specs" id="specs"></div>
+
+            <fieldset class="mods">
+              <legend class="legend">¿Qué quieres?</legend>
+              <label class="mod"><input type="radio" name="modalidad" value="fisico" checked><span><b>Molde fabricado</b><small>Lo hacemos en silicona alimentaria y te lo enviamos</small><em id="mod-fisico"></em></span></label>
+              <label class="mod"><input type="radio" name="modalidad" value="digital"><span><b>Solo el diseño</b><small>Archivos STL para imprimir la caja y colar tú la silicona</small><em id="mod-digital"></em></span></label>
+            </fieldset>
+            <div class="field impresora" id="box-impresora" hidden>
+              <label for="impresora">Tu impresora 3D</label>
+              <select id="impresora">
+                <option value="">Elige tu impresora…</option>
+                <option value="Bambu Lab A1" data-cama="256x256x256">Bambu Lab A1 · 256 × 256 mm</option>
+                <option value="Bambu Lab A1 mini" data-cama="180x180x180">Bambu Lab A1 mini · 180 × 180 mm</option>
+                <option value="Bambu Lab P1S / P1P / X1C" data-cama="256x256x256">Bambu Lab P1S / P1P / X1C · 256 × 256 mm</option>
+                <option value="Prusa MK4 / MK4S" data-cama="250x210x220">Prusa MK4 / MK4S · 250 × 210 mm</option>
+                <option value="Prusa MINI+" data-cama="180x180x180">Prusa MINI+ · 180 × 180 mm</option>
+                <option value="Creality Ender-3 V3 SE" data-cama="220x220x250">Creality Ender-3 V3 SE · 220 × 220 mm</option>
+                <option value="Creality K1" data-cama="220x220x250">Creality K1 · 220 × 220 mm</option>
+                <option value="Creality K1 Max" data-cama="300x300x300">Creality K1 Max · 300 × 300 mm</option>
+                <option value="otra">Otra (indico las medidas)</option>
+              </select>
+              <div class="grid2" id="box-cama" hidden style="margin-top:10px">
+                <div><label for="cama-x">Ancho de la cama (mm)</label><input type="number" id="cama-x" min="80" max="1000" inputmode="numeric" placeholder="220"></div>
+                <div><label for="cama-y">Fondo de la cama (mm)</label><input type="number" id="cama-y" min="80" max="1000" inputmode="numeric" placeholder="220"></div>
+              </div>
+              <p class="hint" id="cabe" aria-live="polite"></p>
+            </div>
+            <div class="recalc">
+              <div>
+                <label for="r-unidades">Moldes iguales</label>
+                <div class="stepper"><button type="button" data-step="r-unidades:-1" aria-label="Menos moldes">−</button><input type="number" id="r-unidades" min="1" max="20" value="1" inputmode="numeric"><button type="button" data-step="r-unidades:1" aria-label="Más moldes">+</button></div>
+              </div>
+              <div>
+                <label for="r-zona">Envío a</label>
+                <select id="r-zona"></select>
+              </div>
+            </div>
+
+            <table class="price"><tbody id="price"></tbody></table>
+            <div id="avisos"></div>
+            <p class="notice">Precio orientativo. Revisamos cada diseño antes de fabricarlo y te confirmamos el importe final.</p>
+
+            <div class="request" id="request">
+              <h3>Solicitar este molde</h3>
+              <form id="req-form" novalidate>
+                <div class="field grid2">
+                  <div><label for="r-nombre">Nombre o empresa</label><input type="text" id="r-nombre" autocomplete="name" required></div>
+                  <div><label for="r-email">Email</label><input type="email" id="r-email" autocomplete="email" required></div>
+                </div>
+                <div class="field"><label for="r-tel">Teléfono (opcional)</label><input type="tel" id="r-tel" autocomplete="tel"></div>
+                <div class="field"><label for="r-notas">Notas (opcional)</label><textarea id="r-notas" placeholder="Fecha que necesitas, colores, dudas…"></textarea></div>
+                <button class="btn btn-primary" type="submit" id="req-go" style="width:100%">Solicitar este molde</button>
+                <ul class="errors" id="req-errors" role="alert"></ul>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head"><h2>Preguntas frecuentes</h2></div>
+      <div class="faq">
+        <details><summary>¿De qué material es el molde?</summary><p>Silicona de uso alimentario con certificación CE, apta para chocolate. La caja de colada se imprime en 3D en nuestro taller.</p></details>
+        <details><summary>¿Qué logo funciona mejor?</summary><p>Uno de un solo color con formas claras: negro sobre fondo blanco o transparente. Si solo tienes una foto o un logo complejo, mándalo igualmente y lo adaptamos.</p></details>
+        <details><summary>¿Cuánto tarda en llegar?</summary><p>[PLAZO DE FABRICACIÓN Y ENVÍO]. Te lo confirmamos al revisar tu diseño.</p></details>
+        <details><summary>¿Por qué el diseño se cobra aparte?</summary><p>El diseño incluye la revisión de tu logo y la caja impresa con la que se fabrican los moldes. Se paga una vez: si repites o pides más moldes iguales, solo pagas los moldes.</p></details>
+        <details><summary>¿Hacéis envíos fuera de España?</summary><p>Sí. Para envíos fuera de España te calculamos el envío al revisar el pedido.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year"></span> Bobmoulds · Moldes de silicona a medida, hechos en Canarias</span>
+    <a href="#crear">Crear mi molde</a>
+  </div>
+</footer>
+
+<script type="module" src="./app.js"></script>
+<script>
+setTimeout(() => { if (!window.__bmApp) { const d = document.createElement("div");
+  d.setAttribute("role", "alert");
+  d.style.cssText = "position:fixed;left:16px;right:16px;bottom:16px;z-index:99;padding:14px 18px;border-radius:14px;background:#9a3f14;color:#fff;font:15px Inter,sans-serif";
+  d.textContent = "No se ha podido cargar el configurador. Reinicia el servidor (iniciar_web.ps1) y recarga la página con Ctrl+F5.";
+  document.body.appendChild(d); } }, 4000);
+</script>
+
+</body>
+</html>

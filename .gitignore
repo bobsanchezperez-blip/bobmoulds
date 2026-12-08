@@ -1,0 +1,39 @@
+# Bobmoulds · repositorio propio (privado)
+
+# Secretos, invitaciones y enlaces del túnel: nunca al repositorio
+correo.json
+invitaciones.json
+invitados.txt
+demo_enlaces.txt
+demo_url.txt
+*.key
+*.pem
+.env
+
+# Datos de clientes: logos, pedidos y modelos generados
+pedidos/
+
+# Documentos legales firmados (se guardan aparte)
+legal/
+
+# Copias puntuales antes de un cambio y papelera
+*.antes_*
+precios_antes_*.json
+_to_delete/
+**/_to_delete/
+web/tmp_*
+
+# Binarios pesados y herramientas externas
+*.exe
+*.stl
+*.STL
+*.blend
+*.blend1
+*.3mf
+*.zip
+
+# Cachés
+__pycache__/
+*.pyc
+*.log
+*.tmp

@@ -1,0 +1,114 @@
+{
+  "chocolate": {
+    "nombre": "Chocolate",
+    "ruta": "/cerebro",
+    "titulo": "Bobmoulds · Laboratorio de bombones",
+    "alimentario": true
+  },
+  "jabon": {
+    "nombre": "Jabón y vela",
+    "ruta": "/jabon",
+    "titulo": "Bobmoulds · Laboratorio de jabones y velas",
+    "kicker": "Laboratorio de jabones y velas · Canarias",
+    "h1": "Piensa una <span class=\"hl\">idea</span>.<br>Te la devolvemos en <span class=\"sp\">jabón</span>.",
+    "lede": "Tu logo entra por un lado; una pastilla en 3D, su molde de silicona y el precio salen por el otro. En un par de minutos.",
+    "pieza": [
+      "pastilla",
+      "pastillas"
+    ],
+    "material": "silicona (no apta para alimentos)",
+    "alimentario": false,
+    "forma": "rect",
+    "rangos": {
+      "ancho": [
+        30,
+        100,
+        70
+      ],
+      "largo": [
+        30,
+        100,
+        50
+      ],
+      "cuerpo": [
+        10,
+        45,
+        25
+      ],
+      "filas": [
+        1,
+        3,
+        2
+      ],
+      "columnas": [
+        1,
+        3,
+        2
+      ]
+    },
+    "frases": [
+      [
+        45,
+        "Pequeña: de muestra o de hotel."
+      ],
+      [
+        75,
+        "Tamaño de pastilla de lavabo."
+      ],
+      [
+        9999,
+        "Grande: una pastilla de ducha o una vela."
+      ]
+    ],
+    "aviso": "Moldes para jabón, velas y cera. No los uses después para alimentos.",
+    "reemplazos": [
+      [
+        "del bombón",
+        "de la pastilla"
+      ],
+      [
+        "el bombón",
+        "la pastilla"
+      ],
+      [
+        "El bombón",
+        "La pastilla"
+      ],
+      [
+        "un bombón",
+        "una pastilla"
+      ],
+      [
+        "Un bombón",
+        "Una pastilla"
+      ],
+      [
+        "Cuántos bombones",
+        "Cuántas pastillas"
+      ]
+    ],
+    "acabados": [
+      [
+        "jabon_lavanda",
+        "Lavanda"
+      ],
+      [
+        "jabon_menta",
+        "Menta"
+      ],
+      [
+        "jabon_rosa",
+        "Rosa"
+      ],
+      [
+        "jabon_miel",
+        "Miel"
+      ],
+      [
+        "vela",
+        "Vela de cera"
+      ]
+    ],
+    "liquido": "de jabón o cera"
+  }
+}

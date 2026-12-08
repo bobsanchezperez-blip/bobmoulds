@@ -1,0 +1,29 @@
+{
+  "A_bandeja_2x3_sin_agujeros_borde2mm": {
+    "medidas_mm": [
+      130.6,
+      92.4,
+      12.5
+    ],
+    "estanco": true,
+    "agujeros_en_cara_por_bombon": 0
+  },
+  "B_bandeja_2x3_con_agujeros_borde2mm": {
+    "medidas_mm": [
+      130.6,
+      92.4,
+      12.5
+    ],
+    "estanco": true,
+    "agujeros_en_cara_por_bombon": 6
+  },
+  "C_prueba_rapida_1_bombon_con_agujeros_borde2mm": {
+    "medidas_mm": [
+      54.2,
+      54.2,
+      12.5
+    ],
+    "estanco": true,
+    "agujeros_en_cara_por_bombon": 6
+  }
+}
